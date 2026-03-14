@@ -1,0 +1,14 @@
+{
+  "name": "temp-node-project",
+  "version": "1.0.0",
+  "description": "Temporary Node.js project with Jenkins pipeline",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT"
+}
